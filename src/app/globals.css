@@ -1,0 +1,74 @@
+@import 'tailwindcss';
+
+:root {
+  --background: #f7f5f0;
+  --foreground: #252321;
+  --card: #fffdf9;
+  --card-foreground: #252321;
+  --primary: #356859;
+  --primary-foreground: #f7f5f0;
+  --secondary: #e6eee8;
+  --secondary-foreground: #284d43;
+  --muted: #edf0eb;
+  --muted-foreground: #66716b;
+  --accent: #e6a56e;
+  --accent-foreground: #4d2b19;
+  --border: #d9dfd7;
+  --ring: #356859;
+  --destructive: #b4544f;
+  --success: #3f8058;
+  --warning: #a66a24;
+  --info: #3f6b91;
+  --radius-control: 0.75rem;
+  --radius-container: 1rem;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #1d2421;
+    --foreground: #f2f2ea;
+    --card: #27312c;
+    --card-foreground: #f2f2ea;
+    --primary: #92c2a4;
+    --primary-foreground: #1d2421;
+    --secondary: #324239;
+    --secondary-foreground: #d9f0df;
+    --muted: #2b3731;
+    --muted-foreground: #b7c2bb;
+    --accent: #efb37d;
+    --accent-foreground: #3f281b;
+    --border: #405047;
+    --ring: #92c2a4;
+    --destructive: #ef938d;
+    --success: #91d4a7;
+    --warning: #efbd74;
+    --info: #9ec6ed;
+  }
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-border: var(--border);
+  --color-ring: var(--ring);
+  --color-destructive: var(--destructive);
+  --color-success: var(--success);
+  --color-warning: var(--warning);
+  --color-info: var(--info);
+  --radius-control: var(--radius-control);
+  --radius-container: var(--radius-container);
+  --shadow-card: 0 1px 2px rgb(37 35 33 / 0.06), 0 10px 24px rgb(37 35 33 / 0.04);
+  --shadow-modal: 0 24px 60px rgb(37 35 33 / 0.22);
+  --font-sans: var(--font-body);
+  --font-heading: var(--font-display);
+}
