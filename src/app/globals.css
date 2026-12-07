@@ -1,0 +1,101 @@
+@import 'tailwindcss';
+
+:root {
+  --background: #f6f7f2;
+  --foreground: #1f2933;
+  --card: #ffffff;
+  --card-foreground: #1f2933;
+  --primary: #2f6f68;
+  --primary-foreground: #f4fbf8;
+  --secondary: #e7efeb;
+  --secondary-foreground: #23443f;
+  --muted: #e9eee9;
+  --muted-foreground: #61706c;
+  --accent: #dcebe4;
+  --accent-foreground: #23443f;
+  --destructive: #b94a48;
+  --destructive-foreground: #fff8f7;
+  --border: #d7e0da;
+  --ring: #2f6f68;
+  --success: #2f6f68;
+  --radius-control: 0.625rem;
+  --radius-container: 0.875rem;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #17211f;
+    --foreground: #edf6f1;
+    --card: #202d2a;
+    --card-foreground: #edf6f1;
+    --primary: #79c8b7;
+    --primary-foreground: #17211f;
+    --secondary: #2b3b37;
+    --secondary-foreground: #edf6f1;
+    --muted: #2a3835;
+    --muted-foreground: #a7b9b2;
+    --accent: #2b4540;
+    --accent-foreground: #edf6f1;
+    --destructive: #f18a83;
+    --destructive-foreground: #271514;
+    --border: #354943;
+    --ring: #79c8b7;
+    --success: #79c8b7;
+  }
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-ring: var(--ring);
+  --color-success: var(--success);
+  --radius-control: var(--radius-control);
+  --radius-container: var(--radius-container);
+  --font-heading: var(--font-geist-sans);
+  --font-sans: var(--font-geist-sans);
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+  body {
+    background: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-geist-sans), sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+}
