@@ -1,0 +1,109 @@
+@import 'tailwindcss';
+
+:root {
+  --background: #f4efe6;
+  --foreground: #20251f;
+  --card: #fffdf8;
+  --card-foreground: #20251f;
+  --primary: #275d4b;
+  --primary-foreground: #f7f2e8;
+  --secondary: #dfb56d;
+  --secondary-foreground: #302413;
+  --accent: #c86f4a;
+  --accent-foreground: #fffaf4;
+  --muted: #e9e2d5;
+  --muted-foreground: #5b6258;
+  --border: #d9cfbf;
+  --ring: #275d4b;
+  --success: #28744a;
+  --warning: #a5631a;
+  --destructive: #b83b3b;
+  --board-light: #e8d6b5;
+  --board-dark: #b8794e;
+  --board-frame: #a56f43;
+  --piece-light: #fffdf8;
+  --piece-dark: #20251f;
+  --radius-control: 0.5rem;
+  --radius-container: 0.75rem;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #1d2420;
+    --foreground: #f4efe6;
+    --card: #28312b;
+    --card-foreground: #f4efe6;
+    --primary: #6db598;
+    --primary-foreground: #16221b;
+    --secondary: #b88643;
+    --secondary-foreground: #fff7e8;
+    --accent: #e2926e;
+    --accent-foreground: #21130c;
+    --muted: #354038;
+    --muted-foreground: #c4c8bd;
+    --border: #455249;
+    --ring: #9bd1b5;
+    --success: #76ca94;
+    --warning: #e1ad65;
+    --destructive: #f28b8b;
+  }
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-border: var(--border);
+  --color-ring: var(--ring);
+  --color-success: var(--success);
+  --color-warning: var(--warning);
+  --color-destructive: var(--destructive);
+  --font-sans: var(--font-body);
+  --color-board-light: var(--board-light);
+  --color-board-dark: var(--board-dark);
+  --color-board-frame: var(--board-frame);
+  --color-piece-light: var(--piece-light);
+  --color-piece-dark: var(--piece-dark);
+  --font-heading: var(--font-display);
+  --radius-control: 0.5rem;
+  --radius-container: 0.75rem;
+}
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+
+  body {
+    background: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-body), sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .game-enter {
+    animation: game-enter 240ms ease-out both;
+  }
+}
+
+@keyframes game-enter {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
